@@ -1,0 +1,11 @@
+
+function UserCard({ name, email}){
+    return (
+        <div class="user-card">
+            <h3>{name}</h3>
+            <p>{email}</p>
+        </div>
+    )
+}
+
+export default UserCard;
